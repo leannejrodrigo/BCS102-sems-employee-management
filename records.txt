@@ -1,0 +1,6 @@
+1001,aysha thasnim,cyber,student,23000
+1002,leanne rodrigo,computer science,student,50000
+1003,yasmin issa,medicine,dentist,10000
+1004,inaya khan,engineering,student,5000
+1005,josh centeno ,Cyber,Student,2000
+1006,jessica rodrigo,medicine,doctor,1000
